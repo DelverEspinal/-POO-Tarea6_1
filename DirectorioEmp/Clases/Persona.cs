@@ -22,10 +22,6 @@ namespace DirectorioEmp.Clases
         public List<Grado> grados = new List<Grado>();
         public List<Cargo> cargos = new List<Cargo>();
 
-
-
-        
-
         //Constructor vacio
         public Persona()
         {

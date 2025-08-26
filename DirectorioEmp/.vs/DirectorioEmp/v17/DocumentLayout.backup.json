@@ -3,7 +3,7 @@
   "WorkspaceRootPath": "C:\\GitHub\\-POO-Tarea6_1\\DirectorioEmp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{44E3AC1E-2F4D-4DD9-8BDD-BF958410DA2F}|DirectorioEmp.csproj|C:\\GitHub\\-POO-Tarea6_1\\DirectorioEmp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{44E3AC1E-2F4D-4DD9-8BDD-BF958410DA2F}|DirectorioEmp.csproj|c:\\github\\-poo-tarea6_1\\directorioemp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{44E3AC1E-2F4D-4DD9-8BDD-BF958410DA2F}|DirectorioEmp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -11,7 +11,7 @@
       "RelativeMoniker": "D:0:0:{44E3AC1E-2F4D-4DD9-8BDD-BF958410DA2F}|DirectorioEmp.csproj|solutionrelative:clases\\grado.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{44E3AC1E-2F4D-4DD9-8BDD-BF958410DA2F}|DirectorioEmp.csproj|c:\\github\\-poo-tarea6_1\\directorioemp\\clases\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{44E3AC1E-2F4D-4DD9-8BDD-BF958410DA2F}|DirectorioEmp.csproj|C:\\GitHub\\-POO-Tarea6_1\\DirectorioEmp\\clases\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{44E3AC1E-2F4D-4DD9-8BDD-BF958410DA2F}|DirectorioEmp.csproj|solutionrelative:clases\\persona.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -36,7 +36,7 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\GitHub\\-POO-Tarea6_1\\DirectorioEmp\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC0AAAARAAAAAAAAAA==",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwDIAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-21T01:19:01.334Z",
               "IsPinned": true,
@@ -53,8 +53,7 @@
               "ViewState": "AgIAADQAAAAAAAAAAAAywFYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-08-21T01:27:48.341Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Bookmark",
@@ -70,8 +69,7 @@
               "RelativeToolTip": "Clases\\Grado.cs",
               "ViewState": "AgIAACAAAAAAAAAAAAAswDMAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-21T01:28:01.224Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-21T01:28:01.224Z"
             },
             {
               "$type": "Document",
@@ -83,8 +81,7 @@
               "RelativeToolTip": "Clases\\Cargo.cs",
               "ViewState": "AgIAACUAAAAAAAAAAADwv0cAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-08-21T01:27:13.366Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-21T01:27:13.366Z"
             }
           ]
         }
